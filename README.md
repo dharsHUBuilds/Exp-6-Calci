@@ -206,6 +206,7 @@ button:hover {
 ***
 
 script.js
+
 [
     let expression = "";
 let justCalculated = false;
