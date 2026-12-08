@@ -80,7 +80,10 @@ index.html
 </html>
 ]
 
+***
+
 style.css
+
 [
 {
     margin: 0;
@@ -199,6 +202,8 @@ button:hover {
     }
 }
 ]
+
+***
 
 script.js
 [
